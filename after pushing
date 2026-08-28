@@ -1,0 +1,120 @@
+ <!DOCTYPE html>
+<html>
+  <head>
+    <title>Modern Web</title>
+    <style> 
+      *{ 
+        margin: 0; 
+        padding: 0; 
+        box-sizing: border-box;
+      }
+
+      body{ 
+        font-family: Arial, sans-serif; 
+        background: #f8f8f6;
+        color: #111;
+      }
+
+     .hero{ 
+         min-height: 100vh; 
+         padding: 100px 35px; 
+     } 
+
+     .small-text { 
+        color: #269879;
+        font-size: 14px; 
+        font-weight: bold; 
+        letter-spacing: 2px;
+        margin-bottom: 55px;
+     }
+     
+     h1{ 
+      font-size: 64px; 
+      line-height: 1.1; 
+      max-width: 750px; 
+      margin-bottom: 45px; 
+     }
+     .description{
+          color: #777; 
+          font-size: 20px;
+          line-height: 1.7; 
+          max-width: 650px; 
+          margin-bottom: 55px; 
+         }
+
+         .buttons{ 
+            display: flex; 
+            gap: 16px; 
+         }
+
+         button{ 
+           border: none;
+           padding: 18px 20px; 
+           border-radius: 12px; 
+           font-size: 16px; 
+           cursor: pointer; 
+         }
+         .browse{ 
+            background: #08a77c;
+            color: white;
+         }
+        .plans{ 
+          background: #e8e8e8;
+          color: #222;
+        }
+        button:hover{ 
+          opacity: 0.8;
+        }
+
+        @media(max-width: 700px) { 
+          h1{ 
+            font-size: 42px; 
+          }
+
+          .description{ 
+            font-size: 17px; 
+          }
+           .hero{
+            padding: 60px 25px; 
+           }
+            .buttons{ 
+              flex-direction: column; 
+              width: 200px; 
+            
+           } 
+        }
+
+    </style> 
+    
+  </head>
+  <body>
+      <section class="hero">
+      <p class = "small-text"> 
+        WEB FOUNDATIONS, DONE PROPERLY
+      </p>
+      
+      <h1>
+      Master the architecture<br>
+      of the modern web
+      </h1>
+
+      <p class ="description">
+        Hands on curriculum designed to take 
+      foundational 
+       syntax to building production-grade interfaces 
+      with modern 
+            layout techniques
+      </p>
+
+      <div class ="buttons">
+        <button class ="browse">
+          ● &nbsp; Browse Curriculum 
+        </button>
+        
+        <button class = "plans"> 
+           View Plans 
+          </button> 
+          </div>
+          </section>
+          </body>
+          </html>
